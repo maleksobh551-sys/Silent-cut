@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Silent Cut</string>
+    <string name="app_brand_caps">SILENT CUT</string>
+    <string name="tagline">صمت أقل، صوت أوضح.</string>
+    <string name="tagline_subtitle">استورد ملفاً صوتياً أو سجّل صوتك مباشرة لإزالة فترات الصمت تلقائياً دون إنترنت.</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">صباح الخير</string>
+    <string name="greeting_afternoon">مساء الخير</string>
+    <string name="greeting_evening">مساء الخير</string>
+    <string name="offline_badge">100% دون إنترنت • معالجة محلية</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_editor">المحرر</string>
+    <string name="nav_record">التسجيل</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">صمت أقل. صوت أكثر.</string>
+    <string name="onboarding_desc_1">أزل فترات الصمت من المحاضرات والبودكاست والتسجيلات الصوتية محلياً على جهازك — دون إنترنت ودون رفع ملفات.</string>
+    <string name="onboarding_title_2">اكتشاف دقيق بـ RMS / dBFS</string>
+    <string name="onboarding_desc_2">اضبط العتبة وأقل مدة صمت والهامش الصوتي مع معاينة حقيقية للموجة قبل التصدير.</string>
+    <string name="onboarding_title_3">مسجّل صوتي احترافي محلي</string>
+    <string name="onboarding_desc_3">سجّل بصيغة WAV بدقة 48 kHz حتى 60 دقيقة مع موجة حية وإيقاف مؤقت واسترجاع آمن.</string>
+    <string name="onboarding_start">ابدأ الآن</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_skip">تخطي</string>
+
+    <!-- Home -->
+    <string name="quick_workflow">مسار سريع</string>
+    <string name="import_audio_file">استيراد ملف صوتي</string>
+    <string name="import_formats_hint">MP3 أو WAV أو M4A أو OGG حتى 60 دقيقة</string>
+    <string name="auto_trim_ready">جاهز للقص التلقائي</string>
+    <string name="instant_silence_scan">فحص فوري للصمت</string>
+    <string name="choose_file">اختر ملفاً</string>
+    <string name="record_new_audio">تسجيل صوت جديد</string>
+    <string name="record_specs_hint">ميكروفون 48 kHz • الحد الأقصى 60 دقيقة</string>
+    <string name="silence_saved">الصمت المُزال</string>
+    <string name="tracks_cleaned">الملفات المعالجة</string>
+    <string name="files_count_fmt">%1$d ملف</string>
+    <string name="recent_projects">أحدث المشاريع</string>
+    <string name="view_all">عرض الكل</string>
+    <string name="batch_processing">معالجة دفعة</string>
+    <string name="history_stats">السجل والإحصائيات</string>
+    <string name="recycle_bin">سلة المحذوفات</string>
+    <string name="no_recent_projects">لا توجد مشاريع صوتية بعد</string>
+    <string name="no_recent_projects_desc">استورد ملفاً صوتياً أو ابدأ تسجيلاً جديداً لإزالة الصمت.</string>
+    <string name="trimmed_approx_fmt">~%1$s مُزال</string>
+    <string name="max_limit_badge">الحد الأقصى 60 دقيقة للملف</string>
+    <string name="recover_recording_title">تم العثور على تسجيل غير مكتمل</string>
+    <string name="recover_recording_desc">انقطع تسجيل سابق قبل حفظه. هل تريد استرجاعه إلى المكتبة؟</string>
+    <string name="recover_action">استرجاع</string>
+    <string name="discard_action">تجاهل</string>
+
+    <!-- Import / Details -->
+    <string name="import_details_title">تفاصيل الملف</string>
+    <string name="file_format">الصيغة</string>
+    <string name="file_duration">المدة</string>
+    <string name="file_size">حجم الملف</string>
+    <string name="file_sample_rate">معدل العينة</string>
+    <string name="file_channels">القنوات</string>
+    <string name="mono_label">أحادي (Mono)</string>
+    <string name="stereo_label">ستيريو (Stereo)</string>
+    <string name="replace_file">استبدال الملف</string>
+    <string name="open_in_editor">تحليل وفتح المحرر</string>
+    <string name="preview_original">معاينة الأصل</string>
+    <string name="duration_valid_badge">ضمن حد 60 دقيقة</string>
+    <string name="original_untouched_note">لا يتم تعديل الملف الأصلي أو حذفه مطلقاً.</string>
+
+    <!-- Recorder -->
+    <string name="recorder_title">مسجّل الصوت</string>
+    <string name="recorder_ready">جاهز للتسجيل</string>
+    <string name="recorder_recording">جارٍ التسجيل • 48 kHz WAV</string>
+    <string name="recorder_paused">متوقف مؤقتاً</string>
+    <string name="recorder_silenced">تم كتم الميكروفون بسبب مكالمة أو تطبيق آخر</string>
+    <string name="recorder_limit_reached">تم بلوغ الحد الأقصى 60 دقيقة</string>
+    <string name="recorder_start">تسجيل</string>
+    <string name="recorder_pause">إيقاف مؤقت</string>
+    <string name="recorder_resume">استكمال</string>
+    <string name="recorder_stop">إنهاء وحفظ</string>
+    <string name="recorder_discard">إلغاء</string>
+    <string name="recorder_open_editor">الانتقال إلى محرر الصمت</string>
+    <string name="recorder_new">تسجيل جديد</string>
+    <string name="recorder_saved_msg">تم حفظ التسجيل بأمان بصيغة WAV.</string>
+    <string name="mic_permission_title">إذن الميكروفون مطلوب</string>
+    <string name="mic_permission_rationale">يحتاج Silent Cut إلى الميكروفون لتسجيل الصوت محلياً على جهازك فقط دون اتصال بالإنترنت.</string>
+    <string name="grant_permission">منح الإذن</string>
+    <string name="open_settings">فتح الإعدادات</string>
+
+    <!-- Editor -->
+    <string name="editor_empty_title">لا يوجد ملف محمّل</string>
+    <string name="editor_empty_desc">استورد ملفاً صوتياً أو سجّل مقطعاً جديداً لمعاينة الموجة وإزالة الصمت.</string>
+    <string name="legend_keep">محفوظ (%1$s)</string>
+    <string name="legend_silence">صمت (%1$s)</string>
+    <string name="legend_selected">محدد</string>
+    <string name="cut_tag">قص</string>
+    <string name="action_keep">احتفاظ</string>
+    <string name="action_cut">حذف</string>
+    <string name="action_preview_cut">معاينة القص</string>
+    <string name="action_preview_silence">سماع الصمت</string>
+    <string name="action_clear_selection">إلغاء التحديد</string>
+    <string name="action_undo">تراجع</string>
+    <string name="action_redo">إعادة</string>
+    <string name="auto_detection">الاكتشاف التلقائي</string>
+    <string name="segments_found_fmt">تم اكتشاف %1$d مقطع صمت</string>
+    <string name="mode_auto">تلقائي</string>
+    <string name="mode_advanced">متقدم</string>
+    <string name="silence_threshold">عتبة الصمت (Threshold)</string>
+    <string name="min_silence_duration">أقل مدة صمت</string>
+    <string name="audio_padding">هامش الصوت (Padding)</string>
+    <string name="hysteresis_label">تثبيت الحواف (Hysteresis 3 dB)</string>
+    <string name="hysteresis_desc">يُحسّن ثبات حدود الصمت دون حذف أي صوت أعلى من العتبة</string>
+    <string name="presets_title">الإعدادات الجاهزة</string>
+    <string name="presets_disclaimer">قيم مبدئية محلية قابلة للتعديل — اضبطها أثناء الاستماع لأفضل نتيجة.</string>
+    <string name="preset_voice_note">تسجيل صوتي</string>
+    <string name="preset_lecture">محاضرة</string>
+    <string name="preset_podcast">بودكاست</string>
+    <string name="preset_interview">مقابلة</string>
+    <string name="preset_personal">شخصي</string>
+    <string name="export_format">صيغة التصدير</string>
+    <string name="format_wav">WAV (بدون فقدان)</string>
+    <string name="format_m4a">M4A (AAC)</string>
+    <string name="format_m4a_unavailable">صيغة M4A غير متوفرة لمعدل العينة هذا — سيتم التصدير بـ WAV</string>
+    <string name="remove_silence_cta">إزالة الصمت (%1$s)</string>
+    <string name="export_clean_cta">تصدير الصوت</string>
+    <string name="nothing_to_export_msg">لا يوجد صوت أعلى من العتبة الحالية — اخفض العتبة أو حدد مناطق للاحتفاظ بها.</string>
+    <string name="zoom_in">تكبير</string>
+    <string name="zoom_out">تصغير</string>
+    <string name="rewind_5s">تراجع 5 ثوانٍ</string>
+    <string name="forward_5s">تقديم 5 ثوانٍ</string>
+    <string name="play">تشغيل</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="detected_segments_list">مقاطع الصمت المكتشفة</string>
+    <string name="toggle_keep_segment">احتفاظ</string>
+    <string name="toggle_cut_segment">حذف</string>
+    <string name="listen_segment">استماع</string>
+
+    <!-- Processing -->
+    <string name="processing_title">معالجة الصوت</string>
+    <string name="stage_validating">فحص الملف ومساحة التخزين…</string>
+    <string name="stage_decoding">فك الترميز إلى كاش PCM…</string>
+    <string name="stage_analyzing">تحليل نوافذ RMS / dBFS…</string>
+    <string name="stage_exporting">تصدير الصوت بعد القص…</string>
+    <string name="stage_verifying">التحقق من صلاحية الملف الناتج…</string>
+    <string name="cancel_processing">إلغاء آمن</string>
+    <string name="processing_cancelled">تم إلغاء العملية بأمان وتنظيف الملفات المؤقتة.</string>
+
+    <!-- Results -->
+    <string name="results_title">تمت المعالجة بنجاح</string>
+    <string name="results_verified_badge">تم التحقق من صلاحية التشغيل</string>
+    <string name="original_duration">المدة الأصلية</string>
+    <string name="final_duration">المدة النهائية</string>
+    <string name="silence_removed_label">الصمت المحذوف</string>
+    <string name="segments_removed_label">المقاطع المحذوفة</string>
+    <string name="original_size_label">الحجم الأصلي</string>
+    <string name="final_size_label">حجم الناتج</string>
+    <string name="save_copy">حفظ في الجهاز</string>
+    <string name="share_audio">مشاركة</string>
+    <string name="reprocess_audio">إعادة التحرير</string>
+    <string name="saved_to_device_msg">تم حفظ نسخة في مساحة الجهاز.</string>
+
+    <!-- Library -->
+    <string name="library_title">المكتبة الصوتية</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_recordings">التسجيلات</string>
+    <string name="filter_processed">المعالجة</string>
+    <string name="filter_imported">المستوردة</string>
+    <string name="search_library">بحث في الملفات…</string>
+    <string name="sort_newest">الأحدث</string>
+    <string name="sort_name">الاسم</string>
+    <string name="sort_duration">المدة</string>
+    <string name="rename">إعادة تسمية</string>
+    <string name="rename_title">تعديل اسم العرض</string>
+    <string name="move_to_bin">نقل إلى السلة</string>
+    <string name="confirm">تأكيد</string>
+    <string name="cancel">إلغاء</string>
+    <string name="library_empty">المكتبة فارغة</string>
+    <string name="library_empty_desc">ستظهر هنا الملفات المستوردة والتسجيلات والملفات المعالجة.</string>
+
+    <!-- Recycle Bin -->
+    <string name="recycle_bin_title">سلة المحذوفات</string>
+    <string name="recycle_bin_note">حذف الملفات المستوردة يحذف المرجع من التطبيق فقط، ويبقى الملف الأصلي على هاتفك سليماً.</string>
+    <string name="restore">استعادة</string>
+    <string name="delete_permanently">حذف نهائي</string>
+    <string name="delete_confirm_title">حذف نهائي؟</string>
+    <string name="delete_confirm_desc">سيؤدي هذا إلى إزالة العنصر نهائياً من Silent Cut ولا يمكن التراجع عنه.</string>
+    <string name="empty_bin">إفراغ السلة</string>
+    <string name="recycle_bin_empty">سلة المحذوفات فارغة</string>
+
+    <!-- History & Statistics -->
+    <string name="history_title">السجل والإحصائيات</string>
+    <string name="total_silence_removed">إجمالي الصمت المحذوف</string>
+    <string name="total_files_processed">الملفات المعالجة</string>
+    <string name="total_time_analyzed">إجمالي الصوت المعالج</string>
+    <string name="status_success">مكتمل</string>
+    <string name="status_failed">فشل</string>
+    <string name="status_cancelled">ملغى</string>
+    <string name="no_history">لا يوجد سجل معالجة بعد</string>
+
+    <!-- Batch -->
+    <string name="batch_title">معالجة دفعة ملفات</string>
+    <string name="batch_subtitle">معالجة عدة ملفات بالتتابع باستخدام إعداد واحد. يجب ألا يتجاوز كل ملف 60 دقيقة.</string>
+    <string name="add_files">إضافة ملفات صوتية</string>
+    <string name="start_batch">بدء المعالجة (%1$d)</string>
+    <string name="batch_status_pending">في الانتظار</string>
+    <string name="batch_status_running">جارٍ المعالجة…</string>
+    <string name="batch_status_done">تم</string>
+    <string name="batch_status_failed">فشل</string>
+    <string name="batch_empty">اختر عدة ملفات صوتية لمعالجتها بالتتابع وإزالة الصمت منها.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="settings_language">اللغة</string>
+    <string name="lang_system">لغة النظام</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+    <string name="settings_defaults">الإعدادات الافتراضية للمعالجة</string>
+    <string name="settings_storage">التخزين والكاش</string>
+    <string name="cache_size_fmt">كاش PCM المؤقت: %1$s</string>
+    <string name="clear_cache">مسح الكاش</string>
+    <string name="cache_cleared_msg">تم تنظيف كاش PCM المؤقت.</string>
+    <string name="settings_about">حول Silent Cut</string>
+    <string name="about_version_fmt">الإصدار %1$s</string>
+    <string name="about_description">تطبيق صوتي يعمل دون إنترنت لتسجيل الصوت واكتشاف الصمت بدقة RMS/dBFS وتحرير الموجة الصوتية وتصدير WAV وM4A.</string>
+    <string name="copyright_notice">© 2026 Malek Ali Madi. All Rights Reserved.</string>
+    <string name="copyright_owner_ar">مالك علي ماضي</string>
+    <string name="privacy_guarantee">100% دون إنترنت • بدون إذن شبكة • تخزين محلي فقط</string>
+
+    <!-- Audio Errors -->
+    <string name="err_too_long">مدة الملف تتجاوز الحد الأقصى المسموح به (60 دقيقة). لم يتم تعديل الملف الأصلي.</string>
+    <string name="err_unsupported_codec">صيغة أو ترميز صوتي غير مدعوم: %1$s</string>
+    <string name="err_unsupported_layout">تخطيط صوتي غير مدعوم (%1$s). يدعم التطبيق Mono/Stereo حتى 96 kHz فقط.</string>
+    <string name="err_corrupt_or_empty">الملف الصوتي فارغ أو تالف أو غير قابل للقراءة.</string>
+    <string name="err_access_lost">انتهت صلاحية الوصول إلى الملف أو أنه مخزّن سحابياً دون إنترنت. يرجى تنزيله محلياً وإعادة اختياره.</string>
+    <string name="err_no_space">مساحة التخزين غير كافية. المطلوب: %1$s، المتاح: %2$s.</string>
+    <string name="err_permission_denied">تم رفض الإذن المطلوب. يرجى تفعيله من إعدادات التطبيق.</string>
+    <string name="err_mic_silenced">تم كتم الميكروفون بسبب مكالمة أو تطبيق آخر. تم حفظ ما تم تسجيله.</string>
+    <string name="err_record_failed">توقف التسجيل بشكل غير متوقع. تم حفظ الجزء المسجّل بأمان.</string>
+    <string name="err_encoder_unavailable">مرمّز AAC/M4A غير متوفر لمعدل العينة هذا على جهازك. يرجى التصدير بصيغة WAV.</string>
+    <string name="err_verify_failed">فشل التحقق من الملف الناتج. تم حذف الملف غير الصالح حفاظاً على سلامتك.</string>
+    <string name="err_nothing_to_export">لا يوجد صوت أعلى من العتبة المحددة. اخفض العتبة أو حدد مقاطع للاحتفاظ بها.</string>
+
+    <!-- Foreground Notifications -->
+    <string name="notif_channel_recording">التسجيل الصوتي</string>
+    <string name="notif_channel_processing">معالجة الصوت</string>
+    <string name="notif_recording_title">Silent Cut يقوم بالتسجيل</string>
+    <string name="notif_recording_text">تسجيل 48 kHz WAV محلياً على الجهاز</string>
+    <string name="notif_processing_title">Silent Cut يعالج الصوت</string>
+    <string name="notif_processing_text">إزالة الصمت دون اتصال بالإنترنت…</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_app_logo">شعار Silent Cut</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_more_options">خيارات إضافية</string>
+    <string name="cd_waveform_canvas">موجة صوتية تفاعلية</string>
+    <string name="cd_open_settings">فتح الإعدادات</string>
+    <string name="cd_close">إغلاق</string>
+</resources>

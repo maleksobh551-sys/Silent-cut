@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Silent Cut</string>
+    <string name="app_brand_caps">SILENT CUT</string>
+    <string name="tagline">Less silence, crisp sound.</string>
+    <string name="tagline_subtitle">Import an audio track or capture a clean voice recording to trim pauses automatically.</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="offline_badge">100% Offline • On-device</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_record">Record</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Less Silence. More Sound.</string>
+    <string name="onboarding_desc_1">Remove dead air from lectures, podcasts, and voice notes locally on your device — zero internet, zero uploads.</string>
+    <string name="onboarding_title_2">Precision RMS Detection</string>
+    <string name="onboarding_desc_2">Adjust threshold, minimum silence duration, and padding with real-time waveform preview before exporting.</string>
+    <string name="onboarding_title_3">Studio-Grade Offline Recorder</string>
+    <string name="onboarding_desc_3">Record 48 kHz WAV up to 60 minutes with live PCM waveform, pause/resume, and crash recovery.</string>
+    <string name="onboarding_start">Get Started</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_skip">Skip</string>
+
+    <!-- Home -->
+    <string name="quick_workflow">Quick Workflow</string>
+    <string name="import_audio_file">Import Audio File</string>
+    <string name="import_formats_hint">MP3, WAV, M4A, or OGG up to 60 min</string>
+    <string name="auto_trim_ready">Auto-trim ready</string>
+    <string name="instant_silence_scan">Instant silence scan</string>
+    <string name="choose_file">Choose File</string>
+    <string name="record_new_audio">Record New Audio</string>
+    <string name="record_specs_hint">48 kHz studio mic • 60 min limit</string>
+    <string name="silence_saved">Silence Saved</string>
+    <string name="tracks_cleaned">Tracks Cleaned</string>
+    <string name="files_count_fmt">%1$d files</string>
+    <string name="recent_projects">Recent Projects</string>
+    <string name="view_all">View all</string>
+    <string name="batch_processing">Batch Process</string>
+    <string name="history_stats">History &amp; Stats</string>
+    <string name="recycle_bin">Recycle Bin</string>
+    <string name="no_recent_projects">No audio projects yet</string>
+    <string name="no_recent_projects_desc">Import an audio file or start a voice recording to begin removing silence.</string>
+    <string name="trimmed_approx_fmt">~%1$s trimmed</string>
+    <string name="max_limit_badge">Max 60 min per file</string>
+    <string name="recover_recording_title">Unfinished Recording Found</string>
+    <string name="recover_recording_desc">A previous recording was interrupted. Recover it to your library?</string>
+    <string name="recover_action">Recover</string>
+    <string name="discard_action">Discard</string>
+
+    <!-- Import / Details -->
+    <string name="import_details_title">File Details</string>
+    <string name="file_format">Format</string>
+    <string name="file_duration">Duration</string>
+    <string name="file_size">File Size</string>
+    <string name="file_sample_rate">Sample Rate</string>
+    <string name="file_channels">Channels</string>
+    <string name="mono_label">Mono (1 ch)</string>
+    <string name="stereo_label">Stereo (2 ch)</string>
+    <string name="replace_file">Replace File</string>
+    <string name="open_in_editor">Analyze &amp; Open Editor</string>
+    <string name="preview_original">Preview Original</string>
+    <string name="duration_valid_badge">Within 60 min limit</string>
+    <string name="original_untouched_note">Original file is never modified or deleted.</string>
+
+    <!-- Recorder -->
+    <string name="recorder_title">Voice Recorder</string>
+    <string name="recorder_ready">Ready to record</string>
+    <string name="recorder_recording">Recording • 48 kHz WAV</string>
+    <string name="recorder_paused">Paused</string>
+    <string name="recorder_silenced">Microphone silenced by another app or call</string>
+    <string name="recorder_limit_reached">60-minute maximum limit reached</string>
+    <string name="recorder_start">Record</string>
+    <string name="recorder_pause">Pause</string>
+    <string name="recorder_resume">Resume</string>
+    <string name="recorder_stop">Finish &amp; Save</string>
+    <string name="recorder_discard">Discard</string>
+    <string name="recorder_open_editor">Edit &amp; Remove Silence</string>
+    <string name="recorder_new">New Recording</string>
+    <string name="recorder_saved_msg">Recording saved safely as WAV.</string>
+    <string name="mic_permission_title">Microphone Access Required</string>
+    <string name="mic_permission_rationale">Silent Cut needs microphone access to record audio locally on your device. Recordings never leave your phone.</string>
+    <string name="grant_permission">Grant Access</string>
+    <string name="open_settings">Open Settings</string>
+
+    <!-- Editor -->
+    <string name="editor_empty_title">No Audio Loaded</string>
+    <string name="editor_empty_desc">Import an audio track or record a new clip to inspect the waveform and trim silence.</string>
+    <string name="legend_keep">Keep (%1$s)</string>
+    <string name="legend_silence">Silence (%1$s)</string>
+    <string name="legend_selected">Selected</string>
+    <string name="cut_tag">CUT</string>
+    <string name="action_keep">Keep</string>
+    <string name="action_cut">Cut</string>
+    <string name="action_preview_cut">Preview Cut</string>
+    <string name="action_preview_silence">Hear Silence</string>
+    <string name="action_clear_selection">Clear</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="auto_detection">Automatic Detection</string>
+    <string name="segments_found_fmt">%1$d silent segments found</string>
+    <string name="mode_auto">Auto</string>
+    <string name="mode_advanced">Advanced</string>
+    <string name="silence_threshold">Silence Threshold</string>
+    <string name="min_silence_duration">Minimum Silence Duration</string>
+    <string name="audio_padding">Audio Padding</string>
+    <string name="hysteresis_label">Detection Hysteresis (3 dB)</string>
+    <string name="hysteresis_desc">Stabilizes boundary edges without cutting audio above threshold</string>
+    <string name="presets_title">Presets</string>
+    <string name="presets_disclaimer">Local starting values — fine-tune while listening for best results.</string>
+    <string name="preset_voice_note">Voice Note</string>
+    <string name="preset_lecture">Lecture</string>
+    <string name="preset_podcast">Podcast</string>
+    <string name="preset_interview">Interview</string>
+    <string name="preset_personal">Personal</string>
+    <string name="export_format">Export Format</string>
+    <string name="format_wav">WAV (Lossless PCM)</string>
+    <string name="format_m4a">M4A (AAC)</string>
+    <string name="format_m4a_unavailable">M4A unavailable for this sample rate — WAV will be used</string>
+    <string name="remove_silence_cta">Remove Silence (%1$s)</string>
+    <string name="export_clean_cta">Export Audio</string>
+    <string name="nothing_to_export_msg">No audio above threshold — lower threshold or mark Keep regions.</string>
+    <string name="zoom_in">Zoom in</string>
+    <string name="zoom_out">Zoom out</string>
+    <string name="rewind_5s">Rewind 5 seconds</string>
+    <string name="forward_5s">Forward 5 seconds</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="detected_segments_list">Detected Silence Segments</string>
+    <string name="toggle_keep_segment">Keep</string>
+    <string name="toggle_cut_segment">Cut</string>
+    <string name="listen_segment">Listen</string>
+
+    <!-- Processing -->
+    <string name="processing_title">Processing Audio</string>
+    <string name="stage_validating">Checking file &amp; storage space…</string>
+    <string name="stage_decoding">Decoding audio to PCM cache…</string>
+    <string name="stage_analyzing">Analyzing RMS / dBFS windows…</string>
+    <string name="stage_exporting">Exporting trimmed audio…</string>
+    <string name="stage_verifying">Verifying exported file…</string>
+    <string name="cancel_processing">Cancel Safely</string>
+    <string name="processing_cancelled">Operation cancelled safely. Temporary files cleaned.</string>
+
+    <!-- Results -->
+    <string name="results_title">Trim Complete</string>
+    <string name="results_verified_badge">Verified playable output</string>
+    <string name="original_duration">Original Duration</string>
+    <string name="final_duration">Final Duration</string>
+    <string name="silence_removed_label">Silence Removed</string>
+    <string name="segments_removed_label">Segments Cut</string>
+    <string name="original_size_label">Original Size</string>
+    <string name="final_size_label">Export Size</string>
+    <string name="save_copy">Save to Device</string>
+    <string name="share_audio">Share</string>
+    <string name="reprocess_audio">Re-edit</string>
+    <string name="saved_to_device_msg">Saved copy to device storage.</string>
+
+    <!-- Library -->
+    <string name="library_title">Audio Library</string>
+    <string name="filter_all">All</string>
+    <string name="filter_recordings">Recordings</string>
+    <string name="filter_processed">Processed</string>
+    <string name="filter_imported">Imported</string>
+    <string name="search_library">Search files…</string>
+    <string name="sort_newest">Newest</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_duration">Duration</string>
+    <string name="rename">Rename</string>
+    <string name="rename_title">Rename Display Name</string>
+    <string name="move_to_bin">Move to Recycle Bin</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="library_empty">Your library is empty</string>
+    <string name="library_empty_desc">Imported tracks, recordings, and trimmed exports will appear here.</string>
+
+    <!-- Recycle Bin -->
+    <string name="recycle_bin_title">Recycle Bin</string>
+    <string name="recycle_bin_note">Imported items remove app references only; original phone files remain untouched.</string>
+    <string name="restore">Restore</string>
+    <string name="delete_permanently">Delete Permanently</string>
+    <string name="delete_confirm_title">Delete Permanently?</string>
+    <string name="delete_confirm_desc">This will permanently remove this item from Silent Cut and cannot be undone.</string>
+    <string name="empty_bin">Empty Bin</string>
+    <string name="recycle_bin_empty">Recycle Bin is empty</string>
+
+    <!-- History & Statistics -->
+    <string name="history_title">History &amp; Statistics</string>
+    <string name="total_silence_removed">Total Silence Removed</string>
+    <string name="total_files_processed">Files Processed</string>
+    <string name="total_time_analyzed">Original Audio Processed</string>
+    <string name="status_success">Completed</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="no_history">No processing history yet</string>
+
+    <!-- Batch -->
+    <string name="batch_title">Batch Processing</string>
+    <string name="batch_subtitle">Process multiple audio tracks sequentially using one preset. Each file must be 60 minutes or less.</string>
+    <string name="add_files">Add Audio Files</string>
+    <string name="start_batch">Start Batch (%1$d)</string>
+    <string name="batch_status_pending">Queued</string>
+    <string name="batch_status_running">Processing…</string>
+    <string name="batch_status_done">Done</string>
+    <string name="batch_status_failed">Failed</string>
+    <string name="batch_empty">Select multiple audio files to queue them for sequential silence removal.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_system">System Default</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ar">العربية</string>
+    <string name="settings_defaults">Default Processing Settings</string>
+    <string name="settings_storage">Storage &amp; Cache</string>
+    <string name="cache_size_fmt">PCM Cache: %1$s</string>
+    <string name="clear_cache">Clear Cache</string>
+    <string name="cache_cleared_msg">Temporary PCM cache cleared.</string>
+    <string name="settings_about">About Silent Cut</string>
+    <string name="about_version_fmt">Version %1$s</string>
+    <string name="about_description">Offline Android audio studio for recording, RMS/dBFS silence detection, manual waveform editing, and lossless WAV or AAC M4A export.</string>
+    <string name="copyright_notice">© 2026 Malek Ali Madi. All Rights Reserved.</string>
+    <string name="copyright_owner_ar">مالك علي ماضي</string>
+    <string name="privacy_guarantee">100% Offline • Zero Internet Permissions • Local Storage Only</string>
+
+    <!-- Audio Errors -->
+    <string name="err_too_long">Audio exceeds the 60-minute maximum limit. Your original file was not modified.</string>
+    <string name="err_unsupported_codec">Unsupported audio codec or format: %1$s</string>
+    <string name="err_unsupported_layout">Unsupported audio layout (%1$s). Only Mono/Stereo up to 96 kHz is supported.</string>
+    <string name="err_corrupt_or_empty">Audio file is empty, corrupted, or unreadable.</string>
+    <string name="err_access_lost">Access to the original file expired or it is stored offline in a cloud provider. Please download it locally and select it again.</string>
+    <string name="err_no_space">Not enough storage space. Required: %1$s, Available: %2$s.</string>
+    <string name="err_permission_denied">Required permission was denied. Please enable it in app settings.</string>
+    <string name="err_mic_silenced">Microphone was silenced by another app or phone call. Your audio so far has been saved.</string>
+    <string name="err_record_failed">Recording stopped unexpectedly. Audio captured so far has been saved.</string>
+    <string name="err_encoder_unavailable">AAC/M4A encoder is unavailable on this device for this sample rate. Please export as WAV instead.</string>
+    <string name="err_verify_failed">Export verification failed. The incomplete output file was deleted for safety.</string>
+    <string name="err_nothing_to_export">No audio is above the current threshold. Lower the threshold or mark Keep regions.</string>
+
+    <!-- Foreground Notifications -->
+    <string name="notif_channel_recording">Audio Recording</string>
+    <string name="notif_channel_processing">Audio Processing</string>
+    <string name="notif_recording_title">Silent Cut is recording</string>
+    <string name="notif_recording_text">Recording 48 kHz WAV locally on device</string>
+    <string name="notif_processing_title">Silent Cut is processing audio</string>
+    <string name="notif_processing_text">Removing silence offline…</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_app_logo">Silent Cut logo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_waveform_canvas">Interactive audio waveform</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_close">Close</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Silent Cut",
+  "description": "100% offline Android audio recorder, RMS/dBFS silence detector, and waveform editor with WAV and M4A export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
